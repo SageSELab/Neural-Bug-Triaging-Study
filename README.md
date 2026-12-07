@@ -17,3 +17,7 @@ Our implementation of each based can be found in the **Models** directory. The f
 - `numpy`
 
 **Diagrams** directory contains our all diagrams of orthogonality and statistical significance test. **Results** directory contains Top1, Top5, Top5 and MRR of developer assignment, and precision, recall and F1-score of component assignment.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
